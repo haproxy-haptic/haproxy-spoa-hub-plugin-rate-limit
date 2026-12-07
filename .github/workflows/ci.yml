@@ -16,7 +16,7 @@ concurrency:
 
 env:
   # renovate: datasource=docker depName=rust
-  RUST_VERSION: "1.94"
+  RUST_VERSION: "1.100"
   # renovate: datasource=crate depName=cargo-auditable
   CARGO_AUDITABLE_VERSION: "0.7.4"
   CARGO_INCREMENTAL: "0"
